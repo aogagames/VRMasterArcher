@@ -1,20 +1,52 @@
 {
+  "schema": 1,
   "processor_revision": "il2cpp-prebuild-v6",
+  "il2cpp_so_sha256": "c6892b8cb143a69191988f00f4b575127474b239fca8ff8d7b2ce1e3a7887316",
+  "global_metadata_sha256": "58b16c9028f99f3ee719e7b31fab728647c291386b04ecf3d5043393a5fe8691",
   "unity_version": "6000.0.77f1",
   "unity_template_version": "20",
   "ndk_version": "27.2.12479018",
-  "abi": ["arm64-v8a"],
+  "abi": [
+    "arm64-v8a"
+  ],
   "target_sdk": 35,
   "native_inventory": [
-    {"name": "lib_burst_generated.so", "sha256": "7eeaaa15795c2609abede7605108029389409bfaf5ca494c597af55a155e36ac"},
-    {"name": "libPicoAmbisonicDecoder.so", "sha256": "96ff5c1abf8a5d9086d0c3fdb13195bc2d2371899dd9656236543d682f81ae38"},
-    {"name": "libPicoAudioRouter.so", "sha256": "10a184a61e33f7663d91757e1eb1b97c9585501c7f363c28a41cf2446693b4d7"},
-    {"name": "libPicoAudioSDKUnityNativePlugin.so", "sha256": "c9d6b0a6e6ce50b050a5389ecb6b056399d07983d9a2757e724581e7ac2caff2"},
-    {"name": "libPicoSpatializer.so", "sha256": "577601e15cd728a08da5610d85e4a6bc497a16218238937429cf6aa90e91e91d"},
-    {"name": "libil2cpp.so", "sha256": "6894c34009234c841a106a3aa5ec0feb6fedd228b947c301494671f63be1a74b"},
-    {"name": "libmain.so", "sha256": "952e8a0e98ae13dab4bfe18a7f33d61ad339c59eed6402fb223d5bbc4723bf43"},
-    {"name": "libpxrplatformloader.so", "sha256": "8babaafc71b642295f03f73ec80141e5705c34b4b5770afc4c86ef238e5ecb05"},
-    {"name": "libunity.so", "sha256": "94c32b31d51fed590ceca665607ca0c84db2d5a85fce23a544f6adfcea1dc3e2"}
+    {
+      "name": "libPicoAmbisonicDecoder.so",
+      "sha256": "96ff5c1abf8a5d9086d0c3fdb13195bc2d2371899dd9656236543d682f81ae38"
+    },
+    {
+      "name": "libPicoAudioRouter.so",
+      "sha256": "10a184a61e33f7663d91757e1eb1b97c9585501c7f363c28a41cf2446693b4d7"
+    },
+    {
+      "name": "libPicoAudioSDKUnityNativePlugin.so",
+      "sha256": "c9d6b0a6e6ce50b050a5389ecb6b056399d07983d9a2757e724581e7ac2caff2"
+    },
+    {
+      "name": "libPicoSpatializer.so",
+      "sha256": "577601e15cd728a08da5610d85e4a6bc497a16218238937429cf6aa90e91e91d"
+    },
+    {
+      "name": "lib_burst_generated.so",
+      "sha256": "7eeaaa15795c2609abede7605108029389409bfaf5ca494c597af55a155e36ac"
+    },
+    {
+      "name": "libil2cpp.so",
+      "sha256": "c6892b8cb143a69191988f00f4b575127474b239fca8ff8d7b2ce1e3a7887316"
+    },
+    {
+      "name": "libmain.so",
+      "sha256": "952e8a0e98ae13dab4bfe18a7f33d61ad339c59eed6402fb223d5bbc4723bf43"
+    },
+    {
+      "name": "libpxrplatformloader.so",
+      "sha256": "8babaafc71b642295f03f73ec80141e5705c34b4b5770afc4c86ef238e5ecb05"
+    },
+    {
+      "name": "libunity.so",
+      "sha256": "9055d419ee5109a8926b5f1b3ce567229ee02a0076206b0b9822cc35bcd8ccce"
+    }
   ],
-  "generated_at": "2026-11-06T10:30:00+08:00"
+  "generated_at": "2026-11-19T21:24:37+08:00"
 }

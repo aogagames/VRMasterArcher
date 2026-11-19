@@ -22,3 +22,15 @@ Thumbs.db
 
 # 调试符号
 symbols/
+
+# 构建缓存与产物（.vibelab: anchored）
+/.gradle/
+/launcher/.gradle/
+/unityLibrary/.gradle/
+/unityLibrary/xrmanifest.androidlib/.gradle/
+/build/
+/launcher/build/
+/unityLibrary/build/
+/unityLibrary/xrmanifest.androidlib/build/
+*.apk
+*_BurstDebugInformation_DoNotShip/
